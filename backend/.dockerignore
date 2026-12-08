@@ -1,0 +1,15 @@
+node_modules
+dist
+uploads
+.env
+.env.*
+!.env.example
+proxy/models
+proxy/ModENv
+proxy/chroma_data
+models
+bin
+*.log
+.DS_Store
+Dockerfile
+.dockerignore

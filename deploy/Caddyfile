@@ -1,0 +1,19 @@
+# Automatic HTTPS (Let's Encrypt) for the API domain set in deploy/.env
+{$API_DOMAIN} {
+	encode gzip
+
+	# Large uploads (backend limit is 30 MB)
+	request_body {
+		max_size 35MB
+	}
+
+	reverse_proxy backend:5001 {
+		# Stream SSE chat/Stitch responses immediately instead of buffering
+		flush_interval -1
+		# LLM answers on CPU can take minutes
+		transport http {
+			read_timeout 10m
+			write_timeout 10m
+		}
+	}
+}

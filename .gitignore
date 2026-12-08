@@ -1,0 +1,46 @@
+# Dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Secrets — only the *.example files are committed
+.env
+.env.*
+!.env.example
+!**/.env.example
+deploy/.env
+
+# Backend runtime data (user uploads, local vector DB)
+backend/uploads/
+backend/proxy/chroma_data/
+
+# Large model files — downloaded at setup time, never committed
+backend/proxy/models/
+backend/proxy/ModENv/
+backend/models/
+backend/bin/
+app/assets/models/*.gguf
+*.gguf
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+
+# Local tool state
+.vercel/
+.claude/settings.local.json
+
+# Personal file kept locally, not published
+app/Resume.pdf
