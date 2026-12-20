@@ -1,12 +1,8 @@
-# Pragya - Where Knowing Begins 🧑‍🏫
-
-Welcome to **Pragya** 📚
+# ALPINE - Where Knowing Begins
 
 ## Project Overview
 
-**Pragya** is a lightweight, multilingual on device AI-powered educational platform that generates curriculum-aligned content in 22+ Indian languages. Designed for **100% offline operation** with **zero reliance on cloud services**, Pragya runs efficiently on low-resource devices (4-8GB RAM) without requiring internet connectivity.
-
-**🏆 Pragya Won Second Place at Technovate: A National Level Hackathon 🎉**
+**ALPINE** is a lightweight, multilingual on device AI-powered educational platform that generates curriculum-aligned content in 22+ Indian languages. Designed for **100% offline operation** with **zero reliance on cloud services**, ALPINE runs efficiently on low-resource devices (4-8GB RAM) without requiring internet connectivity.
 
 ## Tech Stack
 
@@ -45,18 +41,18 @@ Welcome to **Pragya** 📚
 
 ## Features
 
-- **AI Whiteboard (AI-Board)** 📝 - Canvas-based drawing with AI-powered card operations
-- **AI Chat Interface** 💬 - Document upload with RAG-powered multilingual chat
-- **Learning Material Resource (LMR)** 📚 - Generate summaries, quizzes, and revision notes
-- **Educational Poster Generation** 🖼️ - Culturally relevant educational posters
-- **Offline Content Generator (Stitch)** 🌎 - Real-time multilingual content generation
-- **Mobile Application** 📱 - Cross-platform offline-capable mobile app
+- **AI Whiteboard (AI-Board)** - Canvas-based drawing with AI-powered card operations
+- **AI Chat Interface** - Document upload with RAG-powered multilingual chat
+- **Learning Material Resource (LMR)** - Generate summaries, quizzes, and revision notes
+- **Educational Poster Generation** - Culturally relevant educational posters
+- **Offline Content Generator (Stitch)** - Real-time multilingual content generation
+- **Mobile Application** - Cross-platform offline-capable mobile app
 
 ## Setup and Installation
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/Samarth2190/Pragya.git
+   git clone https://github.com/Samarth2190/ALPINE.git
    ```
 2. **Install frontend dependencies:**
    ```bash
@@ -90,7 +86,7 @@ Welcome to **Pragya** 📚
    npm run dev
    ```
 
-**Note:** Pragya runs **fully offline by default** and requires **no external API keys**. All AI processing happens locally using Ollama and local models. The only cloud feature is Stitch's optional "cloud" mode, which uses Groq and needs `GROQ_API_KEY` in `backend/.env`.
+**Note:** ALPINE runs **fully offline by default** and requires **no external API keys**. All AI processing happens locally using Ollama and local models. The only cloud feature is Stitch's optional "cloud" mode, which uses Groq and needs `GROQ_API_KEY` in `backend/.env`.
 
 ## Deployment
 
@@ -100,7 +96,7 @@ See **[DEPLOY.md](DEPLOY.md)** for step-by-step instructions.
 
 ## Contributing
 
-**Contributions are welcomed!** 😁  
+**Contributions are welcomed!**  
 Let's keep the spirit of open source alive!
 
 ---
